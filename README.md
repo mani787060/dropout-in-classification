@@ -1,6 +1,6 @@
 # Dropout in Classification using Artificial Neural Networks
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates the use of **Dropout Regularization** in an Artificial Neural Network (ANN) for a classification problem.
 
@@ -10,7 +10,7 @@ In this notebook, classification models are trained and analyzed **with and with
 
 ---
 
-## 🎯 Objective
+## Objective
 
 The main objectives of this project are to:
 
@@ -23,7 +23,7 @@ The main objectives of this project are to:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 The notebook uses a small dataset containing input values and corresponding target values.
 
@@ -41,7 +41,7 @@ This small dataset is useful for demonstrating neural network behavior and under
 
 ---
 
-## 🧠 What is Dropout?
+## What is Dropout?
 
 **Dropout** is a regularization technique used in neural networks to reduce overfitting.
 
@@ -63,7 +63,7 @@ Because different neurons are randomly disabled during training, the network is 
 
 ---
 
-## 🔬 Experiment
+## Experiment
 
 The notebook compares two classification approaches:
 
@@ -81,7 +81,7 @@ During training, some neurons are randomly deactivated, helping reduce dependenc
 
 ---
 
-## 📈 Performance Comparison
+## Performance Comparison
 
 The notebook analyzes the behavior of the models using training and validation performance.
 
@@ -95,7 +95,7 @@ The comparison helps demonstrate:
 
 ---
 
-## 🔑 Key Concepts Covered
+## Key Concepts Covered
 
 * Artificial Neural Networks
 * Classification
@@ -108,7 +108,7 @@ The comparison helps demonstrate:
 
 ---
 
-## 💡 Key Learnings
+## Key Learnings
 
 ### 1. Dropout Helps Reduce Overfitting
 
@@ -128,7 +128,7 @@ Dropout randomly removes neurons during training. During inference, the network 
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 * **Python**
 * **NumPy**
@@ -141,7 +141,7 @@ Dropout randomly removes neurons during training. During inference, the network 
 
 ---
 
-## 📚 Learning Outcomes
+## Learning Outcomes
 
 After completing this project, I gained a better understanding of:
 
@@ -154,7 +154,7 @@ After completing this project, I gained a better understanding of:
 
 ---
 
-## 🚀 Future Improvements
+## Future Improvements
 
 Possible improvements include:
 
@@ -169,7 +169,7 @@ Possible improvements include:
 
 ---
 
-## 💻 Project Purpose
+## Project Purpose
 
 This project is part of my **Deep Learning learning journey** and focuses on understanding regularization techniques through practical implementation.
 
@@ -177,7 +177,7 @@ The goal is to understand not only **how to use Dropout**, but also **why it is 
 
 ---
 
-## ⭐ Final Takeaway
+## Final Takeaway
 
 **Dropout is a simple and effective technique for reducing overfitting in neural networks.**
 
